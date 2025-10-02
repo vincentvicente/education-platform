@@ -1,13 +1,13 @@
-# 教育科技平台项目
+# Education Platform
 
-这是一个教育科技平台项目，包含前端和后端两部分。
+A full-stack education technology platform for managing children's educational information, featuring a React frontend and Spring Boot backend.
 
-## 项目结构
+## Project Structure
 
-- `/client` - 前端项目（React + TypeScript + Vite）
-- `/server` - 后端项目（Spring Boot）
+- `/client` - Frontend application (React + TypeScript + Vite)
+- `/server` - Backend application (Spring Boot)
 
-## 前端技术栈
+## Frontend Tech Stack
 
 - React
 - TypeScript
@@ -17,49 +17,49 @@
 - React Router
 - Axios
 
-## 后端技术栈
+## Backend Tech Stack
 
 - Spring Boot
 - Spring Security
 - Spring Data JPA
 - PostgreSQL
-- JWT认证
+- JWT Authentication
 
-## 如何运行
+## Getting Started
 
-### 前端
+### Frontend Setup
 
 ```bash
-# 进入前端目录
+# Navigate to frontend directory
 cd client
 
-# 安装依赖
+# Install dependencies
 npm install
 
-# 启动开发服务器
+# Start development server
 npm run dev
 ```
 
-前端服务器将在 http://localhost:8080 运行。
+The frontend server will run at http://localhost:8080
 
-### 后端
+### Backend Setup
 
 ```bash
-# 进入后端目录
+# Navigate to backend directory
 cd server
 
-# 使用Maven构建项目
+# Build the project with Maven
 ./mvnw clean install
 
-# 运行Spring Boot应用
+# Run the Spring Boot application
 ./mvnw spring-boot:run
 ```
 
-后端API将在 http://localhost:8081 运行。
+The backend API will run at http://localhost:8081
 
-## 数据库设计
+## Database Design
 
-### 实体关系图
+### Entity Relationship Diagram
 
 ```
 ┌─────────────────┐         ┌─────────────────┐
@@ -75,27 +75,27 @@ cd server
 │ created_at      │         │ education_goal  │
 │ updated_at      │         │ created_at      │
 └─────────────────┘         │ updated_at      │
-         │                  └─────────────────┘
-         │                          ▲
-         │                          │
-         └────────── One-to-Many ───┘
-         (One user can have multiple children)
+        │                  └─────────────────┘
+        │                          ▲
+        │                          │
+        └────────── One-to-Many ───┘
+        (One user can have multiple children)
 ```
 
-## API端点
+## API Endpoints
 
-### 认证API
+### Authentication API
 
-- `POST /api/auth/register` - 用户注册
-- `POST /api/auth/login` - 用户登录
-- `GET /api/auth/test` - 测试认证API
+- `POST /api/auth/register` - Register a new user
+- `POST /api/auth/login` - User login
+- `GET /api/auth/test` - Test authentication API
 
-### 孩子信息API
+### Children Management API
 
-- `GET /api/children` - 获取当前用户的所有孩子信息
-- `GET /api/children/{id}` - 获取特定孩子信息
-- `POST /api/children` - 创建新的孩子信息
-- `PUT /api/children/{id}` - 更新孩子信息
-- `DELETE /api/children/{id}` - 删除孩子信息
+- `GET /api/children` - Get all children for current user
+- `GET /api/children/{id}` - Get specific child information
+- `POST /api/children` - Create new child record
+- `PUT /api/children/{id}` - Update child information
+- `DELETE /api/children/{id}` - Delete child record
 
 
